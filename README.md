@@ -74,7 +74,7 @@ To handle the `84:16` class imbalance **without introducing fractional dummy val
 
 ## Team — Kelompok 11
 
-- Evriza Ramadhan Maulana
-- Fahriezal Azmi S. A.
-- Akbar Kurnia Habibi
-- Luthfi Adiyatma
+- **Evriza Ramadhan Maulana** — [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana) · [GitHub](https://github.com/Adhonevriza)
+- **Fahriezal Azmi Shidqii Abdillah** — [LinkedIn](https://www.linkedin.com/in/fahriezalazmi/) · [GitHub](https://github.com/azminaf)
+- **Akbar Kurnia Habibi** — [LinkedIn](https://www.linkedin.com/in/akbar-kurnia-habibi-7aa778338/)
+- **Luthfi Adiyatma** — [LinkedIn](https://www.linkedin.com/in/luthfiadiyatma/)
